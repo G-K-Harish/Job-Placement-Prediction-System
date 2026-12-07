@@ -144,32 +144,31 @@ if DATA_PATH.exists():
                 "skills_match_percentage"
             ].mean()
 
-            # The GUVI brief maps Placed to Job Accepted.
-            # The source dataset records placement status only; it
-            # does not independently confirm formal offer acceptance.
-            job_acceptance_proxy = placement_rate
-
             kpi_columns = st.columns(4)
 
             kpi_columns[0].metric(
                 "Total Candidates",
                 f"{total_candidates:,}",
             )
+
             kpi_columns[1].metric(
                 "Placement Rate",
                 f"{placement_rate:.2f}%",
             )
+
             kpi_columns[2].metric(
-                "Job Acceptance Rate*",
-                f"{job_acceptance_proxy:.2f}%",
+                "Job Acceptance Rate",
+                "N/A",
+                help=(
+                "The dataset records placement status, "
+                "not independently verified job-offer acceptance."
+                ),
             )
+
             kpi_columns[3].metric(
                 "Average Interview Score",
                 "N/A",
-                help=(
-                    "The dataset has technical, aptitude and communication "
-                    "scores, but no explicit interview_score field."
-                ),
+                help="No explicit interview_score column exists in the dataset.",
             )
 
             kpi_columns_2 = st.columns(3)
@@ -197,12 +196,6 @@ if DATA_PATH.exists():
                     "The project brief does not define a high-risk "
                     "threshold, and the dataset has no risk label."
                 ),
-            )
-
-            st.caption(
-                "*Job Acceptance Rate is shown as a proxy using the "
-                "project brief's Placed = Job Accepted mapping. The "
-                "dataset does not independently record offer acceptance."
             )
 
             st.info(
