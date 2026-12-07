@@ -1,0 +1,166 @@
+DATA QUALITY AUDIT
+==================================================
+
+1. CATEGORICAL VALUE INSPECTION
+--------------------------------------------------
+
+Column: gender
+gender
+Female    24379
+Male      24028
+male       1549
+female     1544
+Possible formatting variants:
+  female: ['Female', 'female']
+  male: ['Male', 'male']
+
+Column: degree_specialization
+degree_specialization
+Others                    10463
+Electronics               10358
+Information Technology    10298
+Computer Science          10210
+Mechanical                10171
+Possible formatting variants:
+  None detected
+
+Column: internship_experience
+internship_experience
+No      25607
+Yes     23327
+ no      1341
+yes      1225
+Possible formatting variants:
+  no: [' no', 'No']
+  yes: ['Yes', 'yes ']
+
+Column: career_switch_willingness
+career_switch_willingness
+Not Willing    28479
+Willing        14555
+NaN             8466
+Possible formatting variants:
+  None detected
+
+Column: relevant_experience
+relevant_experience
+Relevant        26305
+Not Relevant    16769
+NaN              8426
+Possible formatting variants:
+  None detected
+
+Column: company_tier
+company_tier
+Tier 1     19046
+Tier 2     18301
+Tier 3     12061
+Tier 1       832
+Tier 2       755
+Tier 3       505
+Possible formatting variants:
+  tier 1: ['Tier 1', 'Tier 1 ']
+  tier 2: ['Tier 2', 'Tier 2 ']
+  tier 3: ['Tier 3', 'Tier 3 ']
+
+Column: job_role_match
+job_role_match
+Matched        33456
+Not Matched    11913
+NaN             6131
+Possible formatting variants:
+  None detected
+
+Column: competition_level
+competition_level
+Low       21414
+Medium    19708
+High      10378
+Possible formatting variants:
+  None detected
+
+Column: bond_requirement
+bond_requirement
+Not Required    40231
+Required        11269
+Possible formatting variants:
+  None detected
+
+Column: layoff_history
+layoff_history
+No     37355
+NaN     8467
+Yes     5678
+Possible formatting variants:
+  None detected
+
+Column: relocation_willingness
+relocation_willingness
+Willing        27817
+Not Willing    15208
+NaN             8475
+Possible formatting variants:
+  None detected
+
+Column: status
+status
+Not Placed    35921
+Placed        15579
+Possible formatting variants:
+  None detected
+
+
+2. NUMERIC RANGE INSPECTION
+--------------------------------------------------
+                          min         max  nunique  missing
+age_years                21.0   34.000000     14.0        0
+ssc_percentage           50.0   95.000000  47168.0     2581
+hsc_percentage           50.0   95.000000  47770.0     2065
+degree_percentage        55.0   95.000000  49762.0        0
+technical_score          40.0  100.000000  49273.0        0
+aptitude_score           40.0  100.000000  49569.0        0
+communication_score      45.0  100.000000  49064.0        0
+skills_match_percentage  45.0  100.000000  48804.0        0
+certifications_count      0.0    8.000000      9.0        0
+years_of_experience       0.0    5.000000      6.0        0
+previous_ctc_lpa          1.0   13.844566  47851.0        0
+expected_ctc_lpa          3.0   26.524634  46628.0        0
+notice_period_days        0.0   90.000000      5.0     1582
+employment_gap_months     0.0   18.000000      5.0     1097
+
+
+3. TARGET QUALITY
+--------------------------------------------------
+Missing status values: 0
+Unexpected status values: []
+
+
+4. DUPLICATE INVESTIGATION
+--------------------------------------------------
+Rows belonging to duplicate groups: 2752
+Extra exact duplicate rows: 1376
+
+Status distribution among duplicate-group rows:
+status
+Not Placed    1942
+Placed         810
+
+First five duplicate-group examples:
+ age_years gender  ssc_percentage  hsc_percentage  degree_percentage degree_specialization  technical_score  aptitude_score  communication_score  skills_match_percentage  certifications_count internship_experience  years_of_experience career_switch_willingness relevant_experience  previous_ctc_lpa  expected_ctc_lpa company_tier job_role_match competition_level bond_requirement  notice_period_days layoff_history  employment_gap_months relocation_willingness     status
+        34   Male       85.478485       68.494616          82.030799      Computer Science        55.722055       64.300891            98.960728                79.363751                     0                   Yes                    0               Not Willing            Relevant          1.499618          7.009318       Tier 1    Not Matched            Medium     Not Required                15.0            NaN                    0.0                    NaN Not Placed
+        30   Male             NaN       70.153560          59.278010            Mechanical       100.000000       68.569247            65.584603                88.418583                     4                    No                    2                       NaN        Not Relevant          4.233556          5.818512       Tier 1        Matched            Medium     Not Required                90.0            NaN                    0.0                Willing     Placed
+        29   Male       57.077819       69.710840          76.949597            Mechanical        59.043077       52.091106            88.421050                57.375190                     1                   Yes                    2               Not Willing            Relevant          2.604476          8.149780       Tier 2        Matched              High     Not Required                15.0             No                    0.0                Willing Not Placed
+        33 Female       74.876729       58.335365          62.501946           Electronics        49.740620       56.307519            65.876841                61.763459                     0                    No                    2                       NaN            Relevant          4.300292          6.739745       Tier 3        Matched               Low     Not Required                15.0            NaN                    0.0                Willing Not Placed
+        30   Male       65.502968       78.837258          73.442929            Mechanical        57.478444       40.000000            77.855056                59.302990                     1                    No                    0               Not Willing                 NaN          2.069332          9.724409       Tier 3        Matched            Medium     Not Required                15.0             No                    0.0                Willing Not Placed
+
+
+5. MISSINGNESS OVERLAP
+--------------------------------------------------
+Number of missing fields per row:
+0    19142
+1    20410
+2     9331
+3     2280
+4      309
+5       26
+6        2

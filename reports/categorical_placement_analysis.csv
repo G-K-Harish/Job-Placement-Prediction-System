@@ -1,0 +1,33 @@
+category,total_records,placed_count,feature,placement_rate_pct
+Female,25137,7579,gender,30.15
+Male,24863,7551,gender,30.37
+Computer Science,9907,2941,degree_specialization,29.69
+Electronics,10052,3167,degree_specialization,31.51
+Information Technology,10012,2996,degree_specialization,29.92
+Mechanical,9885,2957,degree_specialization,29.91
+Others,10144,3069,degree_specialization,30.25
+No,26164,6303,internship_experience,24.09
+Yes,23836,8827,internship_experience,37.03
+Missing,8224,2352,career_switch_willingness,28.6
+Not Willing,27644,7919,career_switch_willingness,28.65
+Willing,14132,4859,career_switch_willingness,34.38
+Missing,8183,2088,relevant_experience,25.52
+Not Relevant,16281,3772,relevant_experience,23.17
+Relevant,25536,9270,relevant_experience,36.3
+Tier 1,19305,5779,company_tier,29.94
+Tier 2,18483,5622,company_tier,30.42
+Tier 3,12212,3729,company_tier,30.54
+Matched,32471,11892,job_role_match,36.62
+Missing,5949,1424,job_role_match,23.94
+Not Matched,11580,1814,job_role_match,15.66
+High,10045,2389,competition_level,23.78
+Low,20841,6643,competition_level,31.87
+Medium,19114,6098,competition_level,31.9
+Not Required,39060,12540,bond_requirement,32.1
+Required,10940,2590,bond_requirement,23.67
+Missing,8234,2619,layoff_history,31.81
+No,36241,11649,layoff_history,32.14
+Yes,5525,862,layoff_history,15.6
+Missing,8227,2301,relocation_willingness,27.97
+Not Willing,14781,3884,relocation_willingness,26.28
+Willing,26992,8945,relocation_willingness,33.14

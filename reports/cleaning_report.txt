@@ -1,0 +1,16 @@
+DATA CLEANING REPORT
+=============================================
+Original rows: 51500
+Original columns: 26
+Original exact duplicates: 1376
+Duplicates after text normalization: 1500
+Rows removed as duplicates: 1500
+Final rows: 50000
+Final columns: 26
+Missing values before cleaning: 47290
+Missing values after cleaning: 45920
+Output file: c:\TRAINING_CODES\Job_Acceptance_Prediction\data\processed\HR_Job_Placement_Cleaned.csv
+
+Missing values were not imputed.
+Suspicious salary and experience records were retained.
+The original raw dataset was not modified.

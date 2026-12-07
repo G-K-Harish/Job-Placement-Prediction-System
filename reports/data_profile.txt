@@ -1,0 +1,70 @@
+JOB ACCEPTANCE PREDICTION SYSTEM
+========================================
+
+Dataset shape: (51500, 26)
+Total records: 51500
+Total columns: 26
+
+COLUMN INFORMATION
+----------------------------------------
+age_years                      int64
+gender                           str
+ssc_percentage               float64
+hsc_percentage               float64
+degree_percentage            float64
+degree_specialization            str
+technical_score              float64
+aptitude_score               float64
+communication_score          float64
+skills_match_percentage      float64
+certifications_count           int64
+internship_experience            str
+years_of_experience            int64
+career_switch_willingness        str
+relevant_experience              str
+previous_ctc_lpa             float64
+expected_ctc_lpa             float64
+company_tier                     str
+job_role_match                   str
+competition_level                str
+bond_requirement                 str
+notice_period_days           float64
+layoff_history                   str
+employment_gap_months        float64
+relocation_willingness           str
+status                           str
+
+MISSING VALUES
+----------------------------------------
+                           Missing_Count  Missing_Percentage
+relocation_willingness              8475               16.46
+layoff_history                      8467               16.44
+career_switch_willingness           8466               16.44
+relevant_experience                 8426               16.36
+job_role_match                      6131               11.90
+ssc_percentage                      2581                5.01
+hsc_percentage                      2065                4.01
+notice_period_days                  1582                3.07
+employment_gap_months               1097                2.13
+
+Exact duplicate rows: 1376
+
+TARGET DISTRIBUTION: status
+----------------------------------------
+status
+Not Placed    35921
+Placed        15579
+
+Target percentages:
+status
+Not Placed    69.75
+Placed        30.25
+
+FIRST FIVE RECORDS
+----------------------------------------
+ age_years gender  ssc_percentage  hsc_percentage  degree_percentage  degree_specialization  technical_score  aptitude_score  communication_score  skills_match_percentage  certifications_count internship_experience  years_of_experience career_switch_willingness relevant_experience  previous_ctc_lpa  expected_ctc_lpa company_tier job_role_match competition_level bond_requirement  notice_period_days layoff_history  employment_gap_months relocation_willingness     status
+        27   Male       65.061656       83.842578          75.856526       Computer Science        58.221909       89.566305            64.474484                79.548913                     2                    No                    1                   Willing            Relevant          3.530557          5.805850       Tier 3    Not Matched            Medium     Not Required                15.0             No                   18.0            Not Willing Not Placed
+        24   Male       67.885626       64.973305          73.093588            Electronics        71.927978       54.591971            61.077306                73.316134                     1                  yes                     0               Not Willing            Relevant          9.858155         10.807739       Tier 1        Matched              High         Required                 0.0            NaN                    NaN            Not Willing Not Placed
+        33 Female       73.892471       68.834121          90.196460 Information Technology        72.445041       58.587088            79.494739                75.466980                     1                   Yes                    1                   Willing            Relevant          5.801817          5.476839       Tier 3    Not Matched               Low     Not Required                 0.0             No                    3.0            Not Willing     Placed
+        31   Male       74.145568       76.255126          75.586731             Mechanical        78.855676       61.022065            53.740386                73.676449                     2                    No                    0               Not Willing            Relevant          2.129805          9.980580       Tier 2        Matched               Low     Not Required                 0.0            Yes                    6.0                    NaN Not Placed
+        28   Male       60.475937       65.786336          80.801010 Information Technology        68.286776       65.713731            61.438314                88.994847                     1                    No                    0                   Willing        Not Relevant          7.948314          8.921233       Tier 2        Matched            Medium     Not Required                 0.0             No                    3.0                Willing Not Placed

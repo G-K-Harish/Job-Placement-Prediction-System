@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Model files - use Git LFS or external hosting for large models
+# Uncomment the next line if you are NOT using Git LFS:
+# models/*.joblib
+Add-Content .gitignore "`n# Local source backup"
+Add-Content .gitignore "SRC FILES.zip"
+
+Get-Content .gitignore
